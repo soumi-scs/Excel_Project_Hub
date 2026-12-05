@@ -4,7 +4,7 @@ An interactive Excel dashboard analysing the 2022 sales data of Vrinda Store, an
 
 Project Links
 Excel File: -<a href="https://github.com/soumi-scs/Excel_Project_Hub/blob/main/Vrinda%20Store%20Data%20Analysis.xlsx">
-Dashboard Screenshot: -<a href="https://github.com/soumi-scs/Excel_Project_Hub/blob/main/Screenshot%20(628).png">
+Dashboard Screenshot:-<a href="https://github.com/soumi-scs/Excel_Project_Hub/blob/main/Screenshot%20(628).png">
 
 Objective
 
